@@ -1,6 +1,11 @@
 ﻿# padrao-abstract-factory
 
-Implementacao isolada do padrao abstractfactory extraida do projeto original Padroes-de-Projetos.
+Implementacao em Java do padrao Abstract Factory.
+
+## Estrutura
+
+- `src/main/java`: implementacao do padrao
+- `src/test/java`: testes automatizados
 
 ## Como executar os testes
 
